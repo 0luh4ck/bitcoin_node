@@ -1,0 +1,64 @@
+# Build directories
+build/
+bin/
+out/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# IDEs and editors
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Dependency managers
+vcpkg_installed/
+vcpkg-configuration.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Bitcoin node specific (logs and data)
+*.log
+*.dat
+*.bak
+debug.log
+db.log
+wallet.dat
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
